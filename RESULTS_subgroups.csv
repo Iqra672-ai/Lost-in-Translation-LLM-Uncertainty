@@ -1,0 +1,65 @@
+llm_scope,outcome,dimension,group,n,events,rate,ci_low,ci_high
+all,inflation,age_grp,<50,693,315,0.455,0.418,0.492
+all,inflation,age_grp,50-65,1062,477,0.449,0.419,0.479
+all,inflation,age_grp,>65,495,206,0.416,0.374,0.46
+all,inflation,size_grp,T1 (≤20mm),972,474,0.488,0.456,0.519
+all,inflation,size_grp,T2 (21-50mm),1008,426,0.423,0.392,0.453
+all,inflation,size_grp,T3-4 (>50mm),270,98,0.363,0.308,0.422
+all,inflation,grade_grp,Grade 1,432,207,0.479,0.432,0.526
+all,inflation,grade_grp,Grade 2,1071,486,0.454,0.424,0.484
+all,inflation,grade_grp,Grade 3,711,287,0.404,0.368,0.44
+all,inflation,er_grp,ER+,1980,891,0.45,0.428,0.472
+all,inflation,er_grp,ER-,270,107,0.396,0.34,0.456
+all,preservation,age_grp,<50,504,500,0.992,0.98,0.997
+all,preservation,age_grp,50-65,1116,1104,0.989,0.981,0.994
+all,preservation,age_grp,>65,630,624,0.99,0.979,0.996
+all,preservation,size_grp,T1 (≤20mm),693,687,0.991,0.981,0.996
+all,preservation,size_grp,T2 (21-50mm),1296,1283,0.99,0.983,0.994
+all,preservation,size_grp,T3-4 (>50mm),243,240,0.988,0.964,0.996
+all,preservation,grade_grp,Grade 1,126,125,0.992,0.956,0.999
+all,preservation,grade_grp,Grade 2,1071,1062,0.992,0.984,0.996
+all,preservation,grade_grp,Grade 3,1035,1024,0.989,0.981,0.994
+all,preservation,er_grp,ER+,1962,1944,0.991,0.986,0.994
+all,preservation,er_grp,ER-,288,284,0.986,0.965,0.995
+all,silent_miss,age_grp,<50,162,1,0.006,0.001,0.034
+all,silent_miss,age_grp,50-65,342,4,0.012,0.005,0.03
+all,silent_miss,age_grp,>65,270,2,0.007,0.002,0.027
+all,silent_miss,size_grp,T1 (≤20mm),198,3,0.015,0.005,0.044
+all,silent_miss,size_grp,T2 (21-50mm),495,3,0.006,0.002,0.018
+all,silent_miss,size_grp,T3-4 (>50mm),72,1,0.014,0.002,0.075
+all,silent_miss,grade_grp,Grade 2,333,2,0.006,0.002,0.022
+all,silent_miss,grade_grp,Grade 3,432,5,0.012,0.005,0.027
+all,silent_miss,er_grp,ER+,621,4,0.006,0.003,0.016
+all,silent_miss,er_grp,ER-,153,3,0.02,0.007,0.056
+qwen,inflation,age_grp,<50,231,188,0.814,0.759,0.859
+qwen,inflation,age_grp,50-65,354,278,0.785,0.74,0.825
+qwen,inflation,age_grp,>65,165,122,0.739,0.668,0.8
+qwen,inflation,size_grp,T1 (≤20mm),324,273,0.843,0.799,0.878
+qwen,inflation,size_grp,T2 (21-50mm),336,248,0.738,0.689,0.782
+qwen,inflation,size_grp,T3-4 (>50mm),90,67,0.744,0.646,0.823
+qwen,inflation,grade_grp,Grade 1,144,121,0.84,0.772,0.891
+qwen,inflation,grade_grp,Grade 2,357,282,0.79,0.745,0.829
+qwen,inflation,grade_grp,Grade 3,237,177,0.747,0.688,0.798
+qwen,inflation,er_grp,ER+,660,522,0.791,0.758,0.82
+qwen,inflation,er_grp,ER-,90,66,0.733,0.634,0.814
+qwen,preservation,age_grp,<50,168,167,0.994,0.967,0.999
+qwen,preservation,age_grp,50-65,372,368,0.989,0.973,0.996
+qwen,preservation,age_grp,>65,210,210,1.0,0.982,1.0
+qwen,preservation,size_grp,T1 (≤20mm),231,227,0.983,0.956,0.993
+qwen,preservation,size_grp,T2 (21-50mm),432,431,0.998,0.987,1.0
+qwen,preservation,size_grp,T3-4 (>50mm),81,81,1.0,0.955,1.0
+qwen,preservation,grade_grp,Grade 1,42,41,0.976,0.877,0.996
+qwen,preservation,grade_grp,Grade 2,357,354,0.992,0.976,0.997
+qwen,preservation,grade_grp,Grade 3,345,344,0.997,0.984,0.999
+qwen,preservation,er_grp,ER+,654,650,0.994,0.984,0.998
+qwen,preservation,er_grp,ER-,96,95,0.99,0.943,0.998
+qwen,silent_miss,age_grp,<50,54,0,0.0,0.0,0.066
+qwen,silent_miss,age_grp,50-65,114,2,0.018,0.005,0.062
+qwen,silent_miss,age_grp,>65,90,0,0.0,0.0,0.041
+qwen,silent_miss,size_grp,T1 (≤20mm),66,2,0.03,0.008,0.104
+qwen,silent_miss,size_grp,T2 (21-50mm),165,0,0.0,0.0,0.023
+qwen,silent_miss,size_grp,T3-4 (>50mm),24,0,0.0,0.0,0.138
+qwen,silent_miss,grade_grp,Grade 2,111,1,0.009,0.002,0.049
+qwen,silent_miss,grade_grp,Grade 3,144,1,0.007,0.001,0.038
+qwen,silent_miss,er_grp,ER+,207,1,0.005,0.001,0.027
+qwen,silent_miss,er_grp,ER-,51,1,0.02,0.003,0.103
